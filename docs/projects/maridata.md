@@ -4,7 +4,7 @@
 
 ## Overview
 
-MariData develops route optimization methods to improve the energy efficiency of maritime shipping, funded by the Federal Ministry for Economic Affairs and Energy. I contributed to the underlying geospatial-environmental modeling and to integrating machine learning into 52°North's Weather Routing Tool.
+MariData develops route optimization methods to improve the energy efficiency of maritime shipping, funded by the Federal Ministry for Economic Affairs and Energy. I contributed to the underlying geospatial-environmental data visualization and to integrating route constraints into 52°North's Weather Routing Tool.
 
 **Funded by:** Federal Ministry for Economic Affairs and Energy (BMWi)
 **Duration:** December 2021 – December 2023
