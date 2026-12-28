@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block extrahead %}
+  {% set t = page.title ~ " - " ~ config.site_author if page and page.title and not page.is_homepage else config.site_name %}
+  {% set d = page.meta.description if page and page.meta and page.meta.description else config.site_description %}
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ t | e }}">
+  <meta property="og:description" content="{{ d | e }}">
+  {% if page and page.canonical_url %}<meta property="og:url" content="{{ page.canonical_url }}">{% endif %}
+  <meta property="og:image" content="{{ config.site_url }}assets/images/chitwan-lst-2025.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+{% endblock %}

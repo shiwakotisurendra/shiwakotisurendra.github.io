@@ -11,17 +11,17 @@ A comprehensive, end-to-end guide to building, testing, documenting, and publish
 
 ## Table of Contents
 
-1. [Concepts & Terminology](#concepts--terminology)
+1. [Concepts & Terminology](#concepts-terminology)
 2. [Project Structure](#project-structure)
-3. [Package Metadata — `pyproject.toml`](#package-metadata--pyprojecttoml)
+3. [Package Metadata — `pyproject.toml`](#package-metadata-pyprojecttoml)
 4. [Writing the Package Code](#writing-the-package-code)
 5. [The `__init__.py` File](#the-__init__py-file)
-6. [Subpackages & Modules](#subpackages--modules)
+6. [Subpackages & Modules](#subpackages-modules)
 7. [Managing Dependencies](#managing-dependencies)
 8. [Virtual Environments](#virtual-environments)
 9. [Testing with pytest](#testing-with-pytest)
-10. [Code Quality — Linting & Formatting](#code-quality--linting--formatting)
-11. [Type Hints & mypy](#type-hints--mypy)
+10. [Code Quality — Linting & Formatting](#code-quality-linting-formatting)
+11. [Type Hints & mypy](#type-hints-mypy)
 12. [Documentation](#documentation)
 13. [Versioning](#versioning)
 14. [Building the Distribution](#building-the-distribution)
@@ -30,7 +30,7 @@ A comprehensive, end-to-end guide to building, testing, documenting, and publish
 17. [Command-Line Scripts](#command-line-scripts)
 18. [Packaging Data Files](#packaging-data-files)
 19. [Namespace Packages](#namespace-packages)
-20. [Complete Example — `textkit`](#complete-example--textkit)
+20. [Complete Example — `textkit`](#complete-example-textkit)
 
 ---
 

@@ -11,7 +11,7 @@ A comprehensive guide to building web applications with Flask — covering every
 
 ## Table of Contents
 
-1. [Installation & Setup](#installation--setup)
+1. [Installation & Setup](#installation-setup)
 2. [Application Factory](#application-factory)
 3. [Routing](#routing)
 4. [Request Object](#request-object)
@@ -23,10 +23,10 @@ A comprehensive guide to building web applications with Flask — covering every
 10. [Database with Flask-SQLAlchemy](#database-with-flask-sqlalchemy)
 11. [Forms with Flask-WTF](#forms-with-flask-wtf)
 12. [Authentication with Flask-Login](#authentication-with-flask-login)
-13. [REST APIs & JSON](#rest-apis--json)
+13. [REST APIs & JSON](#rest-apis-json)
 14. [Error Handling](#error-handling)
-15. [Middleware & Hooks](#middleware--hooks)
-16. [Sessions & Cookies](#sessions--cookies)
+15. [Middleware & Hooks](#middleware-hooks)
+16. [Sessions & Cookies](#sessions-cookies)
 17. [File Uploads](#file-uploads)
 18. [Testing](#testing)
 19. [Deployment](#deployment)

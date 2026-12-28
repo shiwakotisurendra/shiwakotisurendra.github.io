@@ -1,4 +1,5 @@
 ---
+description: Earth observation, web GIS and funded research projects by Surendra Shiwakoti.
 hide:
   - toc
   - navigation
@@ -6,44 +7,76 @@ hide:
 
 # Projects
 
-A selection of my funded research and geospatial projects. Click any card to see the full write-up.
+## Earth observation
 
-<div class="grid" markdown>
-
-<div class="project-card" markdown>
-![](../assets/images/placeholder-project.png)
-
-**[CoSite — Climate Adaptation Portal](cosite.md)**
-
-Geospatial frameworks and a Climate Adaptation Portal supporting German municipalities with climate risk visualization and spatial planning. Funded by the Federal Ministry of Education and Research.
-
-`Google Earth Engine` `PostGIS` `Python`
-
-[View Project →](cosite.md){ .md-button }
-</div>
+<div class="project-grid" markdown>
 
 <div class="project-card" markdown>
-![](../assets/images/placeholder-project.png)
+![Satellite-derived land surface temperature of Chitwan, Nepal, 2025](../assets/images/chitwan-lst-2025.jpg)
 
-**[MariData — Maritime Route Optimization](maridata.md)**
+### [Chitwan heat map](chitwan-heat-map.md)
 
-Machine learning and route optimization for a maritime Weather Routing Tool, including a new OpenSeaMap database and ingestion pipeline. Funded by the Federal Ministry for Economic Affairs and Energy.
+Interactive surface temperature and vegetation maps for 2015–2026, updated by GitHub Actions without Google Earth Engine.
 
-`Python` `GeoServer` `PostGIS` `REST APIs`
+`Python` `Landsat` `STAC` `Leaflet`
 
-[View Project →](maridata.md){ .md-button }
 </div>
 
 <div class="project-card" markdown>
-![](../assets/images/placeholder-project.png)
+![Urban heat island zones of Bharatpur, Nepal, 2021](../assets/images/bharatpur-uhi-card.jpg)
 
-**[UKIS-PySAT — Satellite Data Processing](ukis-pysat.md)**
+### [Urban heat in Bharatpur](bharatpur-urban-heat.md)
 
-Python tools and SpatioTemporal Asset Catalogs (STAC) for accessing and processing Sentinel/Landsat imagery, built at the German Aerospace Center (DLR).
+MSc thesis on land cover change and urban heat islands from Landsat 8 imagery, 2013–2021.
 
-`pystac` `AWS S3` `Cloud Optimized GeoTIFF`
+`Python` `QGIS` `Landsat 8` `Streamlit`
 
-[View Project →](ukis-pysat.md){ .md-button }
+</div>
+
+</div>
+
+## Funded research
+
+<div class="project-grid" markdown>
+
+<div class="project-card" markdown>
+
+### [CoSite: climate adaptation portal](cosite.md)
+
+Geodata services and climate risk visualisation for German municipalities, at TH Köln. 2024 to present.
+
+`Google Earth Engine` `PostGIS` `GeoServer` `GeoNode`
+
+</div>
+
+<div class="project-card" markdown>
+
+### [MariData: energy-efficient ship routing](maridata.md)
+
+Route constraints and an OpenSeaMap database for 52°North's Weather Routing Tool. 2021–2023.
+
+`Python` `PostGIS` `REST APIs`
+
+</div>
+
+<div class="project-card" markdown>
+
+### [UKIS-PySAT: satellite data access](ukis-pysat.md)
+
+Python tools and STAC catalogues for Sentinel and Landsat imagery, at DLR. 2021.
+
+`pystac` `AWS S3` `COG`
+
 </div>
 
 </div>
+
+## Tools and code
+
+| Project | What it does | Built with |
+|---|---|---|
+| [Field Survey](https://github.com/shiwakotisurendra/field-survey) | Android app for collecting points, photos and clips, offline if needed, and saving them to a GeoNode layer | React Native, Leaflet, FastAPI |
+| [LST Viewer](https://github.com/shiwakotisurendra/lst-viewer) | Web app design where a user draws an area and GitHub Actions computes its Landsat surface temperature | Leaflet, Cloudflare Workers, Rasterio |
+| [Leverkusen UHI Viewer](https://github.com/shiwakotisurendra/leverkusen-uhi-viewer) | Yearly summer heat island maps for 2015–2025, with a temperature series for any point you click | Google Earth Engine |
+
+[More on GitHub](https://github.com/shiwakotisurendra?tab=repositories){ .md-button }

@@ -26,4 +26,4 @@ hide:
 
 ---
 
-*For a full list, see [Google Scholar](https://scholar.google.com) or [ResearchGate](https://www.researchgate.net).*
+*See also my [ResearchGate](https://www.researchgate.net/profile/Surendra-Shiwakoti) and [ORCID](https://orcid.org/0009-0000-4212-8182) profiles.*

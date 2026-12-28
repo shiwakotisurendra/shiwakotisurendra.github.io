@@ -1,11 +1,20 @@
-# Surendra Shiwakoti's Portfolio
+# Surendra Shiwakoti: geospatial portfolio
 
-This is the repository for my portfolio website. The portfolio is hosted at https://shiwakotisurendra.github.io/
+Source of **[shiwakotisurendra.github.io](https://shiwakotisurendra.github.io/)**: projects, publications and free tutorials on Earth observation, GIS and geospatial Python.
 
- This website is built using the following tools
- 
-* MkDocs
-* GitHub Pages
-* GitHub Actions
+## Run it locally
 
-> Tip: You can get the portfolio template from [Spatial Thoughts](https://github.com/spatialthoughts/portfolio-website-template)
+```bash
+pip install -r requirements.txt
+mkdocs serve
+```
+
+Then open <http://localhost:8000>.
+
+## Edit it
+
+- Pages are Markdown files in `docs/`.
+- To add a project, create `docs/projects/your-project.md`, add it to `nav` in `mkdocs.yml`, and add a card in `docs/projects/index.md`.
+- Every push to `main` rebuilds the site with GitHub Actions and publishes it to the `gh-pages` branch.
+
+Built with [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/), starting from the [Spatial Thoughts portfolio template](https://github.com/spatialthoughts/portfolio-website-template).

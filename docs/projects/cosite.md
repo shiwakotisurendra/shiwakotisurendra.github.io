@@ -1,14 +1,12 @@
 # CoSite — Climate Adaptation and Resilience Strategies for Municipalities
 
-![Project overview image](../assets/images/placeholder-project.png)
-
 ## Overview
 
 CoSite supports municipalities in Germany with geospatial frameworks for climate adaptation and spatial planning, funded by the Federal Ministry of Education and Research. I contribute to the project's Climate Adaptation Portal — the system architecture, data integration, and user-facing dashboards that help local decision-makers visualize climate risk.
 
-**Funded by:** Federal Ministry of Education and Research (BMBF)
-**Duration:** January 2024 – Present
-**Role:** Research Associate, Geospatial Science
+**Funded by:** Federal Ministry of Education and Research (BMBF)  
+**Duration:** January 2024 – Present  
+**Role:** Research Associate, Geospatial Science  
 **Status:** In progress
 
 ---

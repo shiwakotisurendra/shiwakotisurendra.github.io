@@ -1,14 +1,12 @@
 # UKIS-PySAT — Satellite Data Processing Framework
 
-![Project overview image](../assets/images/placeholder-project.png)
-
 ## Overview
 
 UKIS-PySAT is a Python-based toolkit developed at the German Aerospace Center (DLR) for accessing and processing satellite imagery. During my internship I extended the framework's data-access tools and built SpatioTemporal Asset Catalogs (STAC) for Earth observation data management.
 
-**Institution:** German Aerospace Center (DLR)
-**Duration:** March 2021 – August 2021
-**Role:** Student Intern
+**Institution:** German Aerospace Center (DLR)  
+**Duration:** March 2021 – August 2021  
+**Role:** Student Intern  
 **Status:** Completed
 
 ---
@@ -47,4 +45,5 @@ UKIS-PySAT is a Python-based toolkit developed at the German Aerospace Center (D
 
 ## Links
 
+[UKIS-PySAT on GitHub](https://github.com/dlr-eoc/ukis-pysat){ .md-button }
 [DLR - German Aerospace Center](https://www.dlr.de/){ .md-button }

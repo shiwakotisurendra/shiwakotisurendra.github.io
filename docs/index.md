@@ -1,145 +1,77 @@
 ---
+title: Home
+description: Surendra Shiwakoti, geospatial researcher and developer in Köln. Earth observation, urban heat analysis, spatial data infrastructure and web GIS.
 hide:
   - toc
   - navigation
 ---
-<!--
-CHECKLIST FOR THIS PAGE:
-- [ ] Replace [YOUR NAME] with your full name (3 places)
-- [ ] Replace [YOUR JOB TITLE] with your current or target role
-- [ ] Replace [YOUR TAGLINE] with a short phrase describing your focus
-- [ ] Rewrite the About Me paragraph with your own words
-- [ ] Replace assets/images/profile.png with your actual photo (keep the filename or update it below)
-- [ ] Replace assets/images/about.png with your own image (a field photo, map, or workspace shot)
-- [ ] Edit the skill cards to match your actual skills (add, remove, or rename cards as needed)
-- [ ] Update GitHub and LinkedIn links in the Connect section
-- [ ] Add your CV PDF to docs/assets/ and update the filename in the Download CV button
--->
 
+<div class="hero" markdown>
+<img src="assets/images/profile.png" alt="Portrait of Surendra Shiwakoti" class="profile-photo" width="128" height="128">
+<div class="hero-text" markdown>
 
+# Surendra Shiwakoti
 
-<div class="hero">
-  <img src="assets/images/profile.png" alt="Surendra Shiwakoti" class="profile-photo">
-  <h1>Surendra Shiwakoti</h1>
-  <p><strong>Research Associate at TH-Köln (Geospatial)</strong></p>
-  <p><em>Turning spatial data into insights | GIS | Remote Sensing | Python</em></p>
+**Research Associate in geospatial science, TH Köln**
+
+I turn satellite data into heat maps, geodata platforms and web tools that cities can use to plan for a changing climate.
+
+[See my projects](projects/index.md){ .md-button .md-button--primary }
+[Download CV](assets/surendra-CV.pdf){ .md-button }
+
+</div>
 </div>
 
----
+<p class="hero-credit">Background: land surface temperature in Chitwan, Nepal, March–May 2025, from my <a href="projects/chitwan-heat-map/">Chitwan heat map</a>.</p>
 
-## About Me
+## Selected work
 
-<div class="about-section" markdown>
-<div class="about-text" markdown>
+<div class="project-grid" markdown>
 
-The biggest challenges our planet faces today are climate change, rapid urbanization, and natural disasters occuring around us. I work on the geospatial tools and data pipelines needed to understand exactly where, why, and what we can do about it. 
-My expertise lies at the intersection of remote sensing, spatial data science, and software engineering. I translate complex, multi-source Earth observation data into actionable intelligence and interactive Web-GIS applications that drive sustainable decision-making.
-Currently, I support Co-Site Project at Cologne University of Applied Sciences to facilitate datasets to visualize climate risks, model urban growth effects, and support municipalities for data-driven decisions for global environmental challenges.
+<div class="project-card" markdown>
+![Satellite-derived land surface temperature of Chitwan, Nepal, 2025](assets/images/chitwan-lst-2025.jpg)
 
-### My core research / support areas
+### [Chitwan heat map](projects/chitwan-heat-map.md)
 
-🌍 **Climate & Disaster Resilience**
-
-    - Urban heat islands
-    - Land-use change
-    - Climate change adaptation
-
-💻 **Geospatial Automation**
-
-    - Python pipelines
-    - Google Earth Engine workflows
-
-📊 **Interactive Web-GIS**
-
-    - Dashboards
-    - Web applications
-
-🚀 **Advanced Spatial Modeling**
-
-    - Machine learning
-    - Geosimulation
-    - Photogrammetry
-
-**Core Toolkit:**
-
-    - Languages: Python, JavaScript, R, SQL, Java
-    - Platforms & Tools: Google Earth Engine (GEE), QGIS, ArcGIS, ENVI, ERDAS, SDI
+Yearly surface temperature and vegetation maps for 2015–2026, built from Landsat by an automated Python pipeline.
 
 </div>
 
-<div class="about-image">
-  <img src="assets/images/about.jpg" alt="About">
+<div class="project-card" markdown>
+![Urban heat island zones of Bharatpur, Nepal, 2021](assets/images/bharatpur-uhi-card.jpg)
+
+### [Urban heat in Bharatpur](projects/bharatpur-urban-heat.md)
+
+My MSc thesis: how urban growth and heat islands developed together in a fast-growing Nepali city, 2013–2021.
+
 </div>
 
 </div>
 
----
+[All projects](projects/index.md) · [Publications](publications.md)
 
-[View My Projects :material-arrow-right:](projects/index.md){ .md-button .md-button--primary }
-[Download CV :material-download:](assets/[YOUR-NAME]-CV.pdf){ .md-button }
+## About me
 
+I am a geomatics engineer with an MSc in Geoinformatics from the University of Münster. At TH Köln (Cologne University of Applied Sciences) I work on [CoSite](projects/cosite.md), which helps German municipalities see and plan for climate risk.
 
----
+Before that I was a research software engineer at 52°North and an intern at the German Aerospace Center (DLR). I like the whole path from raw imagery to a map someone can act on: processing, analysis, data services and the interface.
 
-## Skills
+## What I work with
 
-<div class="grid cards" markdown>
+| Area | Tools and methods |
+|---|---|
+| **Earth observation** | Google Earth Engine, Landsat, Sentinel, SAR, land surface temperature, land cover classification, change detection |
+| **GIS** | QGIS, ArcGIS Pro, GDAL/OGR, GRASS GIS, ENVI |
+| **Programming** | Python (GeoPandas, Rasterio, Xarray), R (sf, terra), JavaScript, SQL |
+| **Machine learning** | scikit-learn, XGBoost, PyTorch, TensorFlow, U-Net and SAM segmentation |
+| **Spatial data infrastructure** | PostGIS, GeoServer, GeoNode, OGC services, STAC, cloud-optimised GeoTIFF, AWS S3 |
+| **Web mapping** | Leaflet, MapLibre GL, OpenLayers, Folium, Streamlit |
+| **Drone and survey data** | Mission planning, Agisoft Metashape, OpenDroneMap, CloudCompare, GNSS |
 
--   :material-layers:{ .lg .middle } **GIS & Remote Sensing**
+## Get in touch
 
-    ---
+I am open to work opportunities, research collaborations and project discussions.
 
-    - QGIS, ArcGIS Pro, Google Earth Engine
-    - GDAL / OGR, GRASS GIS
-    - Multispectral and SAR image analysis
-    - Cloud Native Geospatial (COG, STAC, Zarr)
-
--   :material-code-braces:{ .lg .middle } **Programming**
-
-    ---
-
-    - Python — GeoPandas, NumPy, Pandas, Matplotlib
-    - R — sf, terra, ggplot2
-    - JavaScript — Leaflet, MapLibre GL
-    - SQL, PostgreSQL + PostGIS
-
--   :material-star-four-points:{ .lg .middle } **Machine Learning & GeoAI**
-
-    ---
-
-    - Supervised classification — Random Forest, XGBoost
-    - Deep learning for image segmentation — U-Net, SAM
-    - scikit-learn, PyTorch, TensorFlow
-    - Object detection in satellite imagery
-
--   :material-earth:{ .lg .middle } **Web Mapping & Data**
-
-    ---
-
-    - Leaflet.js, Folium, MapLibre GL JS
-    - Cloud storage — AWS S3, Google Cloud Storage
-    - Data formats — GeoTIFF, GeoParquet, NetCDF
-    - Streamlit for data-driven web apps
-
--   :material-database:{ .lg .middle } **Data & Cloud**
-
-    ---
-
-    - PostgreSQL + PostGIS
-    - Cloud storage: AWS S3, Google Cloud Storage
-    - Data formats: GeoJSON, GeoTIFF, NetCDF, Zarr, GeoParquet
-
--   :material-airplane:{ .lg .middle } **Drone / UAV Data Processing**
-
-    - Mission planning and flight operations
-    - Photogrammetry: Agisoft Metashape, OpenDroneMap
-    - Point cloud processing: CloudCompare, PDAL
-</div>
-
-
----
-
-## Connect
-
-[GitHub](https://github.com/shiwakotisurendra){ .md-button }
+[Email me](mailto:shiwakotisurendra@gmail.com){ .md-button .md-button--primary }
 [LinkedIn](https://linkedin.com/in/geosuren){ .md-button }
+[GitHub](https://github.com/shiwakotisurendra){ .md-button }

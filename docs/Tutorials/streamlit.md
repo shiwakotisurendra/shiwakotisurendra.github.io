@@ -11,19 +11,19 @@ A comprehensive guide to building data apps with Streamlit — covering every ma
 
 ## Table of Contents
 
-1. [Installation & Setup](#installation--setup)
-2. [Text & Markdown Display](#text--markdown-display)
+1. [Installation & Setup](#installation-setup)
+2. [Text & Markdown Display](#text-markdown-display)
 3. [Data Display](#data-display)
-4. [Charts & Visualization](#charts--visualization)
+4. [Charts & Visualization](#charts-visualization)
 5. [Input Widgets](#input-widgets)
-6. [Layout & Containers](#layout--containers)
+6. [Layout & Containers](#layout-containers)
 7. [Media](#media)
 8. [State Management](#state-management)
 9. [Caching](#caching)
 10. [Forms](#forms)
-11. [Progress & Status](#progress--status)
+11. [Progress & Status](#progress-status)
 12. [Sidebar](#sidebar)
-13. [Pages & Navigation](#pages--navigation)
+13. [Pages & Navigation](#pages-navigation)
 14. [Configuration](#configuration)
 15. [Complete App Example](#complete-app-example)
 
